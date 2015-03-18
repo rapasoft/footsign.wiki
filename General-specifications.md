@@ -17,13 +17,16 @@ Basic application:
 
 Additional features: (paid version)
 =====================================
+Second stage:
 - Matchmaking
 	- challenge other players for a specific date/time
 	- book a specific time
 	- let other people join you
-	- random oponents (using specific algorithms to connect weak or strong players)
+	- random opponents (using specific algorithms to connect weak or strong players)
+
+Third stage:
 - ERNI Tournament mode
-	- create new torunament with specific teams
+	- create new tournament with specific teams
 	- create roster
 	- set dates/times, prices etc. (Marco Dietrich Grand Prix)
 
